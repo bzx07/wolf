@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="description" content="Conoce Wolf FX Pro, el bot de Forex para MetaTrader y CopyTrader. Accede a la comunidad oficial en Telegram.">
+  <title>WOLF FX PRO | Comunidad oficial</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+      --gold: #e4b95d;
+      --gold-light: #ffe7ae;
+      --text: #f5f3ee;
+      --muted: #bbb9b4;
+      --line: rgba(228,185,93,.19);
+    }
+    * { box-sizing: border-box; }
+    html { min-width: 0; background: #0b0c0e; }
+    body { margin: 0; color: var(--text); background: #0b0c0e; -webkit-font-smoothing: antialiased; }
+    .page {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 42px 24px;
+      background: radial-gradient(ellipse at 18% 38%, #352916 0, transparent 46%),
+                  radial-gradient(ellipse at 100% 95%, #1a180f 0, transparent 45%), #0b0c0e;
+    }
+    .shell {
+      width: min(100%, 1120px);
+      background: #111214;
+      border: 1px solid var(--line);
+      border-radius: 25px;
+      overflow: hidden;
+      box-shadow: 0 28px 90px #0007;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0,.88fr) minmax(0,1.12fr);
+      align-items: center;
+      gap: clamp(26px, 5vw, 66px);
+      padding: clamp(28px,5.2vw,64px);
+    }
+    .art {
+      min-width: 0;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: clamp(10px, 2.2vw, 24px);
+      border: 1px solid #b68a3955;
+      border-radius: 20px;
+      background: radial-gradient(ellipse at center, #211c12 0, #101112 78%);
+      box-shadow: inset 0 0 38px #d7ab4110, 0 0 38px #d7ab410c;
+    }
+    .art img {
+      display: block;
+      width: auto;
+      height: auto;
+      max-width: 100%;
+      max-height: 410px;
+      object-fit: contain;
+      border-radius: 10px;
+    }
+    .copy { min-width: 0; }
+    .brand {
+      margin: 0 0 21px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--gold-light);
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: .11em;
+    }
+    .brand::before {
+      content: "";
+      width: 25px;
+      height: 2px;
+      background: var(--gold);
+      box-shadow: 0 0 10px #e4b95d66;
+      flex: none;
+    }
+    h1 {
+      font-size: clamp(35px,4.6vw,58px);
+      line-height: 1.06;
+      letter-spacing: -.045em;
+      font-weight: 800;
+      text-wrap: balance;
+      margin: 0;
+      overflow-wrap: break-word;
+    }
+    h1 span { color: var(--gold-light); }
+    .description { color: var(--muted); font-size: 17px; line-height: 1.7; margin: 20px 0 26px; max-width: 500px; }
+    .cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 11px;
+      width: min(100%, 450px);
+      min-height: 62px;
+      padding: 17px 22px;
+      background: linear-gradient(112deg,#ffe5a1,#e4b95d 55%,#c9973d);
+      border: 1px solid #ffe5a1;
+      border-radius: 11px;
+      color: #1c1509;
+      font-size: 15px;
+      font-weight: 900;
+      text-align: center;
+      text-decoration: none;
+      line-height: 1.3;
+      animation: glow 3s ease-in-out infinite;
+      transition: filter .18s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .cta:hover { filter: brightness(1.08); animation-play-state: paused; }
+    .cta:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 5px; }
+    .cta svg { width: 21px; height: 21px; flex: none; fill: currentColor; }
+    @keyframes glow {
+      0%,100% { box-shadow: 0 7px 24px #d9aa3233,0 0 0 0 #e4b95d12; }
+      50% { box-shadow: 0 8px 34px #d9aa3250,0 0 0 5px #e4b95d08; }
+    }
+    .risk { color: #aaa7a0; font-size: 11px; line-height: 1.6; margin: 19px 0 0; max-width: 450px; }
+    .features {
+      border-top: 1px solid var(--line);
+      background: #151515;
+      display: grid;
+      grid-template-columns: repeat(3,minmax(0,1fr));
+    }
+    .feature { padding: 25px 24px; min-width: 0; }
+    .feature + .feature { border-left: 1px solid var(--line); }
+    .feature strong {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--gold-light);
+      font-size: 16px;
+      line-height: 1.4;
+    }
+    .feature p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
+    @media (max-width: 800px) {
+      .page { padding: 14px 12px 24px; }
+      .shell { max-width: 510px; border-radius: 20px; }
+      .hero { grid-template-columns: minmax(0,1fr); gap: 22px; padding: 25px 23px 24px; }
+      .art { width: fit-content; max-width: 100%; margin: auto; padding: 10px; border-radius: 16px; }
+      .art img { max-height: 215px; }
+      .copy { text-align: center; }
+      .brand { justify-content: center; margin-bottom: 12px; font-size: 13px; }
+      .brand::before { width: 16px; }
+      h1 { font-size: clamp(30px,8.8vw,43px); }
+      .description { margin: 15px auto 23px; font-size: 15px; line-height: 1.55; }
+      .cta { width: 100%; min-height: 58px; margin-inline: auto; font-size: 14px; padding-inline: 12px; }
+      .risk { margin: 16px auto 0; }
+      .features { grid-template-columns: minmax(0,1fr); padding: 0 23px; }
+      .feature { padding: 14px 0; }
+      .feature + .feature { border-left: 0; border-top: 1px solid var(--line); }
+      .feature strong { font-size: 14px; margin-bottom: 3px; }
+      .feature p { font-size: 12px; }
+    }
+    @media (max-width: 360px) {
+      .hero { padding: 21px 16px; gap: 17px; }
+      .art img { max-height: 176px; }
+      .features { padding: 0 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cta { animation: none; transition: none; }
+    }
+  </style>
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '4674117879469899');
+  fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+</head>
+<body>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=4674117879469899&amp;ev=PageView&amp;noscript=1" alt=""></noscript>
+  <main class="page">
+    <div class="shell">
+      <section class="hero" aria-label="Wolf FX Pro">
+        <figure class="art">
+          <img src="https://onlinenew1.com/wp-content/uploads/2026/10/photo_2026-02-08_09-20-37.jpg" alt="Logo de Wolf FX Pro" fetchpriority="high" decoding="async">
+        </figure>
+        <div class="copy">
+          <p class="brand">WOLF FX PRO</p>
+          <h1>Automatización de Forex. <span>Control de tu estrategia.</span></h1>
+          <p class="description">Conoce nuestro bot para MetaTrader, CopyTrader y las herramientas de gestión de riesgo. Descubre cómo funciona el sistema dentro de nuestra comunidad oficial en Telegram.</p>
+          <a id="telegram-main" class="cta" href="https://t.me/+pCxuKjvmoWE3MDk5">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.8 3.4 2.9 10.7c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.9 5.8c.2.6.6.6 1 .2l2.3-2.2 4.9 3.6c.9.5 1.5.2 1.7-.9l3.2-15.4c.3-1.3-.5-1.9-1.5-1.5zM8.3 13.4l11.1-7-9.2 8.3-.4 3.7z"/></svg>
+            ENTRAR A LA COMUNIDAD
+          </a>
+          <p class="risk">18+ · Operar en Forex y CFDs implica un riesgo elevado de pérdida. La automatización no garantiza beneficios.</p>
+        </div>
+      </section>
+      <section class="features" aria-label="Funciones del sistema">
+        <article class="feature">
+          <strong>Bot para MT4 y MT5</strong>
+          <p>Ejecución automática según la estrategia configurada.</p>
+        </article>
+        <article class="feature">
+          <strong>CopyTrader</strong>
+          <p>Replicación de operaciones de una estrategia conectada.</p>
+        </article>
+        <article class="feature">
+          <strong>Gestión de riesgo</strong>
+          <p>Parámetros ajustables y supervisión de las operaciones.</p>
+        </article>
+      </section>
+    </div>
+  </main>
+  <script>
+    document.getElementById('telegram-main').addEventListener('click', function () {
+      if (typeof window.fbq === 'function') {
+        window.fbq('track', 'Lead');
+      }
+    });
+  </script>
+</body>
+</html>
